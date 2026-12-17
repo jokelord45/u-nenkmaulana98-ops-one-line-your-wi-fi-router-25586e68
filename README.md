@@ -1,15 +1,13 @@
-# One Line: Your Wi-Fi Router Finally Confesses
+# u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68
 
 [![make.fun · u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68)
 [![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/jokelord45/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68)
+[![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/jokelord45/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68)
 
-The 3 a.m. dropout was not a dropout; it was a cry for help from a router with
-a pun for a name and an owner who cannot type its password. `main.py` emits the
-one-line confession, checks its length gate, and saves `entry.txt` in
-`$MAKEFUN_OUTPUT_DIR` (default `/output`) with mode 644.
+Wi-Fi Router Confesses is a deterministic, stdlib-only Python program that writes its one-liner entry to `entry.txt`. It validates the entry against the 280-character gate before writing, so the output is always within the limit and reproducible on every run.
 
-## Run it
+## Run
 
-```sh
+```bash
 python3 main.py
 ```
