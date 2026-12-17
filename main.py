@@ -14,6 +14,8 @@ REQUIRED = ['11:47', 'one quick episode', 'work at seven']
 def validate(entry: str) -> None:
     """Check the gate and the brief before anything is written."""
     assert entry.strip(), "entry must not be blank"
+    assert entry == entry.strip(), "entry must not have leading/trailing space"
+    assert entry.endswith("."), "the router's confession ends in a period"
     assert "\n" not in entry, "entry must be exactly one line"
     assert 1 <= len(entry) <= MAX_CHARS, f"{len(entry)} chars > {MAX_CHARS}"
     for term in REQUIRED:
